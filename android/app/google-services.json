@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1079911448359",
+    "project_id": "edge-property",
+    "storage_bucket": "edge-property.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1079911448359:android:336609c43610e35a88b302",
+        "android_client_info": {
+          "package_name": "com.example.zone"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC9E3-cvqZ66B1QIyEg4ESgbuctvwf60HU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
